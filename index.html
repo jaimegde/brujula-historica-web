@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brújula Histórica - Descubre la Historia de España</title>
+    <meta name="description"
+        content="Brújula educativa con datos históricos de España, guerreros legendarios y lugares icónicos.">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0D1B2A 0%, #1B263B 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .icon {
+            font-size: 100px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #D4AF37;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            color: #E0E1DD;
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+        }
+
+        .badges {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .badge {
+            background: #D4AF37;
+            color: #0D1B2A;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+
+        .badge:hover {
+            transform: scale(1.05);
+        }
+
+        .badge.android {
+            background: #3DDC84;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .feature {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .feature h3 {
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            color: #E0E1DD;
+            line-height: 1.5;
+        }
+
+        .warriors {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .warriors h2 {
+            color: #D4AF37;
+            margin-bottom: 20px;
+        }
+
+        .warrior-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .warrior-tag {
+            background: rgba(212, 175, 55, 0.2);
+            border: 1px solid #D4AF37;
+            padding: 8px 16px;
+            border-radius: 20px;
+            color: #D4AF37;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #8B9CB8;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #D4AF37;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hero">
+        <div class="icon">🧭</div>
+        <h1>Brújula Histórica</h1>
+        <p class="tagline">Descubre la historia de España de una forma única</p>
+
+        <div class="badges">
+            <a href="#" class="badge">📱 App Store</a>
+            <a href="#" class="badge android">🤖 Google Play</a>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="feature">
+            <div class="feature-icon">🧭</div>
+            <h3>Brújula Interactiva</h3>
+            <p>Apunta hacia lugares históricos y descubre la distancia y dirección desde tu ubicación.</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">⚔️</div>
+            <h3>12 Guerreros</h3>
+            <p>Colecciona héroes legendarios desde Blas de Lezo hasta El Cid Campeador.</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">📜</div>
+            <h3>130+ Datos</h3>
+            <p>Recibe cada día un nuevo dato histórico fascinante sobre España.</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">🏰</div>
+            <h3>11 Destinos</h3>
+            <p>Descubre lugares icónicos como Santiago de Compostela y el Palacio Real.</p>
+        </div>
+    </div>
+
+    <div class="warriors">
+        <h2>Guerreros Legendarios</h2>
+        <div class="warrior-list">
+            <span class="warrior-tag">🏴‍☠️ Blas de Lezo</span>
+            <span class="warrior-tag">⚔️ El Cid</span>
+            <span class="warrior-tag">✝️ Don Pelayo</span>
+            <span class="warrior-tag">🗡️ Hernán Cortés</span>
+            <span class="warrior-tag">⛰️ Francisco Pizarro</span>
+            <span class="warrior-tag">☪️ Almanzor</span>
+            <span class="warrior-tag">🔱 Jaime I</span>
+            <span class="warrior-tag">👑 Fernando III</span>
+            <span class="warrior-tag">🎖️ Gran Capitán</span>
+            <span class="warrior-tag">🐘 Aníbal</span>
+            <span class="warrior-tag">🦅 Julio César</span>
+            <span class="warrior-tag">🛡️ Viriato</span>
+        </div>
+    </div>
+
+    <footer>
+        <a href="support.html">Soporte</a> ·
+        <a href="privacy-policy.html">Privacidad</a><br><br>
+        © 2026 Bitu Corp SL · Madrid, España<br>
+        <a href="mailto:support@planappzo.com">support@planappzo.com</a>
+    </footer>
+</body>
+
+</html>
